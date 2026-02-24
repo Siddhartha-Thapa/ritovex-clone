@@ -13,7 +13,7 @@ const Hero=()=>{
         <div className={`transition-all duration-700 ease-out flex flex-col md:flex-row items-center justify-between min-h-screen px-6 md:px-16 pt-32 md:pt-0
         ${show ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}>
 
-            <div className="max-w-xl">
+            <div className="max-w-xl md:mt-30">
                 <div className='bg-gray-100 font-medium text-sm p-1 w-fit'>
                     Creative Ideas That Inspire Growth
                 </div>
@@ -41,7 +41,7 @@ const Hero=()=>{
                 </div>
             </div>
 
-            <div className='mt-16 md:mt-0 w-full md:w-1/2'>
+            <div className='mt-16 md:mt-40 w-full md:w-1/2'>
                 <img className="w-full h-auto" src={banner} alt="" />
             </div>
         </div>
