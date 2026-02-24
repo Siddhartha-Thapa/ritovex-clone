@@ -6,6 +6,7 @@ import { IoFolderOutline } from "react-icons/io5";
 import { TfiCup } from "react-icons/tfi";
 import { FiUsers } from "react-icons/fi";
 import { BiPhoneCall } from "react-icons/bi";
+import {Link} from 'react-router-dom';
 
 const About=()=>{
     const [show, setShow]= useState(false)
@@ -113,7 +114,7 @@ const About=()=>{
 
             {/* Bottom Section */}
             <div className="flex flex-col sm:flex-row items-center gap-4 sm:col-span-2 mt-4">
-                
+                <Link to='/about' >
                 <button className="group relative h-12 cursor-pointer overflow-hidden rounded-md bg-black px-8 font-medium text-white">
                     <div className="relative flex flex-col transition-transform duration-500 ease-[cubic-bezier(0.6,0.01,0,1)] group-hover:-translate-y-12">
                         <span className="flex h-12 items-center justify-center">
@@ -124,6 +125,7 @@ const About=()=>{
                         </span>
                     </div>
                 </button>
+                </Link>
 
                 <div className="flex items-center gap-4">
                     <div className="bg-gray-100 w-12 h-12 flex justify-center items-center rounded-lg">

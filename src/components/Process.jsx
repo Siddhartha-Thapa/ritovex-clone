@@ -21,7 +21,7 @@ const Process=()=>{
                             <div className="text-6xl font-bold text-gray-300 mt-2 mr-5">01</div>
                         </div>
                         <div className="grid grid-rows-2 ml-5">
-                            <div className="text-4xl font-semibold">
+                            <div className="md:text-4xl text-2xl font-semibold">
                                 Discovery & Strategy
                             </div>
                             <div>
@@ -37,7 +37,7 @@ const Process=()=>{
                             <div className="text-6xl font-bold text-gray-300 mt-2 mr-5">02</div>
                         </div>
                         <div className="grid grid-rows-2 ml-5">
-                            <div className="text-4xl font-semibold">
+                            <div className="md:text-4xl text-2xl font-semibold">
                                 Design & Development
                             </div>
                             <div>
@@ -53,7 +53,7 @@ const Process=()=>{
                             <div className="text-6xl font-bold text-gray-300 mt-2 mr-5">03</div>
                         </div>
                         <div className="grid grid-rows-2 ml-5">
-                            <div className="text-4xl font-semibold">
+                            <div className="md:text-4xl text-2xl font-semibold">
                                 Discovery & Strategy
                             </div>
                             <div>
@@ -67,7 +67,7 @@ const Process=()=>{
                 </div>
 
             </div>
-            <div className="absolute md:mt-70 ml-6 mt-50">
+            <div className="absolute md:mt-70 ml-6 mt-60">
                 <button class="group relative h-12 cursor-pointer overflow-hidden rounded-md bg-black px-8 font-medium text-white">
                     <div class="relative flex flex-col transition-transform duration-500 ease-[cubic-bezier(0.6,0.01,0,1)] group-hover:-translate-y-12">
                         

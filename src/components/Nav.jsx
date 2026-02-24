@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react"
 import { Link } from 'react-router-dom';
 import { BiPhoneCall } from "react-icons/bi";
+import { IoReorderThreeSharp } from "react-icons/io5";
 const Nav=()=>{
     const [show, setShow] = useState(false);
         useEffect(() => {
@@ -10,12 +11,21 @@ const Nav=()=>{
     const options=["About Us","Teams","Portfolio","Blogs","Contact Us"]
     return(
         <>
-        <div className={`transition-all flex md:flex md:h-20 fixed h-20 w-full top-0 left-0 md:w-full z-50 shadow-md bg-white duration-700 ease-out
+        <div className={`transition-all flex md:gap-0 md:flex md:h-20 fixed h-20 w-full top-0 left-0 md:w-full z-50 shadow-md bg-white duration-700 ease-out
         ${show ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}>
-            <div className=" md:w-40 border-none md:border md:border-dotted md:pt-0 pt-5">
-                <img className="md:pl-5 md:p-5" src="https://cdn.prod.website-files.com/6877e02f5387b6bdd6d338ec/6877fc04a8637ed3fa554e53_Ritovex%20Logo.svg" alt="" />
+            <div className=" md:w-40 border-none md:border md:border-dotted md:pt-0 pt-5 shrink-0">
+                <Link to='/'>
+                <img className="md:pl-5 md:p-7 w-35 pl-3 md:w-50" src="https://cdn.prod.website-files.com/6877e02f5387b6bdd6d338ec/6877fc04a8637ed3fa554e53_Ritovex%20Logo.svg" alt="" />
+                </Link>
             </div>
-            <div className="md:border md:border-dotted ">
+            <div className="md:hidden ml-5 mt-5">
+                <div className="md:hidden flex gap-4 text-md font-semibold justify-center">
+                    <Link to='/about'><div className="w-19">About us</div></Link>
+                    <Link to='/service'><div>Services</div></Link>
+                    <Link to='/Project'><div>Projects</div></Link>
+                </div>
+            </div>
+            <div className="md:border md:border-dotted">
                 <div className=" invisible md:visible md:flex md:gap-5 md:pl-40 md:pr-40 md:w-210 md:pt-5 md:font-medium md:text-lg ">
                 <Link to="/"><ul className="cursor-pointer">Home</ul></Link>
                 <Link to="/about">
