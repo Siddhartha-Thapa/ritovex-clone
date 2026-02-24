@@ -6,7 +6,7 @@ import {motion} from 'framer-motion'
 const Contactus =()=>{
     return(
         <>
-        <motion.div className='h-auto'
+        <motion.div className='md:h-250'
           initial={{ opacity: 0, y: 50 }} // Hidden state
               whileInView={{ opacity: 1, y: 0 }} // Visible state
               viewport={{ once: true, amount: 0.5 }} // Trigger options
