@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-loop-scroll: loop-scroll 50s linear infinite;
+
+  @keyframes loop-scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-100%); }
+  }
+
+
+  --spacing-18: 4.5rem;
+}
+@theme {
+  --animate-reveal-up: reveal-up 1s ease-out forwards;
+
+  @keyframes reveal-up {
+    0% {
+      opacity: 0;
+      transform: translateY(100%);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
