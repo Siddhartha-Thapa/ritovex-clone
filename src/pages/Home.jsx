@@ -9,7 +9,7 @@ import Banner2 from '../components/Banner2'
 import Testimonial from '../components/Testimonial'
 import Contact from '../components/Contact'
 import Blog from '../components/Blog'
-import Footer  from '../components/footer'
+import Footer  from '../components/Footer'
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import React from 'react'
 function Home() {
